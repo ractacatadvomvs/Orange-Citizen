@@ -1,0 +1,133 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to bottom right, #f57c00, #ffa726);
+    height: 100vh;
+    position: relative;
+}
+
+/* Login container */
+.login-container {
+    position: absolute;
+    top: 40px;
+    right: 40px;
+    background-color: white;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    width: 300px;
+    text-align: center;
+}
+
+.login-container h2 {
+    color: #f57c00;
+    margin-bottom: 24px;
+}
+
+.card select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 16px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: #f57c00;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #ef6c00;
+}
+
+/* -------------------- */
+/* Navbar for dashboard */
+/* -------------------- */
+/* -------------------- */
+/* Navbar for dashboard */
+/* -------------------- */
+.navbar {
+    position: fixed;        /* laging nasa taas */
+    top: 0;                 /* dikit sa pinaka-itaas */
+    left: 0;                /* dikit sa kaliwa */
+    width: 100%;            /* edge-to-edge sa window */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgba(0,0,0,0.2);
+    padding: 15px 30px;
+    z-index: 1000;          /* siguraduhin na nasa ibabaw ng ibang elements */
+}
+
+.navbar .logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: white;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.navbar ul li a:hover {
+    color: #000;
+}
+
+/* Sign Out button - smaller and aligned right */
+.signout-btn {
+    background-color: #fff;
+    color: #f57c00;
+    border: none;
+    padding: 5px 10px;       /* mas gamay nga size */
+    border-radius: 2px;
+    width:max-content;
+    cursor: pointer;
+    font-weight: 500;
+    font-size: 0.85rem;      /* gamay nga font */
+    margin-right: 60px;      /* ipush sa pinaka-right side */
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.signout-btn:hover {
+    background-color: #f57c00;
+    color: #fff;
+}
+
+
+/* Responsive navbar */
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .navbar ul {
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 10px;
+    }
+}
